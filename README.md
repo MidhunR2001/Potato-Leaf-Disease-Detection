@@ -1,5 +1,8 @@
-url link for Potato-Leaf-Disease-Detection
+Test url link for Potato-Leaf-Disease-Detection
 https://potato-leaf-disease-detection-yvbyf6uwxwp7xh3gnblwld.streamlit.app/
+
+Google collab link
+https://colab.research.google.com/drive/1HlOVF7TxOYc-JVnfRhseXVdAU-1Z4TXL
 
 
 # 🥔 Potato Leaf Disease Classification using Deep Learning (CNN)
