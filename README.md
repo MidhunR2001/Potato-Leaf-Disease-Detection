@@ -1,4 +1,4 @@
-Test url link for Potato-Leaf-Disease-Detection
+Website link
 https://potato-leaf-disease-detection-yvbyf6uwxwp7xh3gnblwld.streamlit.app/
 
 Google collab link
